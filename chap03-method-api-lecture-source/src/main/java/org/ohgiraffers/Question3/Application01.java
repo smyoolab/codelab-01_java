@@ -82,5 +82,7 @@ public class Application01 {
         System.out.print("좋아하는 색을 한 단어로 입력하세요 : ");
         String color = sc.next();
         System.out.println("좋아하는 색 = " + color);
+
+        sc.close();
     }
 }
