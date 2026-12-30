@@ -1,0 +1,264 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AgentSessionsTreeProjectOrder">{}</component>
+  <component name="AirSandboxBuildReloadHold"><![CDATA[{}]]></component>
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="14a633c4-9ad4-4fc4-ac7c-6e175cf2a544" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/gradle.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/ohgiraffers/practice/hard/Application1.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/ohgiraffers/practice/normal/Application1.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/ohgiraffers/section01/array/Application1.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/ohgiraffers/section01/array/Application2.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/ohgiraffers/section01/array/Application3.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/ohgiraffers/section02/dimensional/Application1.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/ohgiraffers/section02/dimensional/Application2.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/ohgiraffers/section02/dimensional/Application3.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/ohgiraffers/section03/copy/Application1.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/ohgiraffers/section03/copy/Application2.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ExternalProjectsData">
+    <projectState path="$PROJECT_DIR$">
+      <ProjectState />
+    </projectState>
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "smyoolab"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "git@github.com:smyoolab/codelab-01_java.git",
+    "accountId": "aeb4edfc-b5f2-477b-8f06-1530e60e3d35"
+  }
+}]]></component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.0000000522135684" />
+      <entry key="S10" value="1.0002285028870164" />
+      <entry key="S30" value="1.0612656353974175" />
+      <entry key="S60" value="1.2594005839850324" />
+      <entry key="M2" value="1.6359979857667777" />
+      <entry key="M5" value="2.9028179153871267" />
+      <entry key="M10" value="8.363389288858915" />
+      <entry key="M15" value="16.765626851491803" />
+      <entry key="M30" value="42.63886210474053" />
+      <entry key="H1" value="85.15765763299792" />
+      <entry key="H2" value="152.93530550622387" />
+      <entry key="H4" value="237.6636351401258" />
+      <entry key="D1" value="383.0467005389404" />
+      <entry key="W1" value="420.3106190244475" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="2.916492265724575E-108" />
+      <entry key="S2" value="1.3122291027499441E-27" />
+      <entry key="S5" value="1.9604230642568283E-11" />
+      <entry key="S10" value="5.601630785530145E-6" />
+      <entry key="S30" value="0.027326228477921356" />
+      <entry key="S60" value="0.2336018180111431" />
+      <entry key="M2" value="0.7099072800559684" />
+      <entry key="M5" value="1.6844781126183175" />
+      <entry key="M10" value="4.069958875645407" />
+      <entry key="M15" value="7.514495322108093" />
+      <entry key="M30" value="17.81072027502686" />
+      <entry key="H1" value="33.33099719708832" />
+      <entry key="H2" value="55.46087130431342" />
+      <entry key="H4" value="81.21561584681874" />
+      <entry key="D1" value="123.48100493703296" />
+      <entry key="W1" value="134.1003129951475" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="4.795125482642469E-6" />
+      <entry key="MS500" value="0.08632965300899105" />
+      <entry key="S2" value="0.5420508113682173" />
+      <entry key="S5" value="0.7827372933121844" />
+      <entry key="S10" value="0.8849485382683605" />
+      <entry key="S30" value="1.0468303200167595" />
+      <entry key="S60" value="1.4670593602354536" />
+      <entry key="M2" value="2.3278139386680694" />
+      <entry key="M5" value="4.575257627232872" />
+      <entry key="M10" value="12.416390851338205" />
+      <entry key="M15" value="24.256395411494385" />
+      <entry key="M30" value="60.41823042301772" />
+      <entry key="H1" value="118.45870581816935" />
+      <entry key="H2" value="208.37144744021526" />
+      <entry key="H4" value="318.86115849091544" />
+      <entry key="D1" value="506.5230831531371" />
+      <entry key="W1" value="554.4102131198367" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 0,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3NuQB8BOUTc2wSATwF328MfbWyy" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Gradle.chap05-array-lecture-source [:com.ohgiraffers.practice.hard.Application1.main()].executor": "Debug",
+    "Gradle.chap05-array-lecture-source [:com.ohgiraffers.practice.normal.Application1.main()].executor": "Run",
+    "Gradle.chap05-array-lecture-source [:com.ohgiraffers.section01.array.Application1.main()].executor": "Debug",
+    "Gradle.chap05-array-lecture-source [:com.ohgiraffers.section01.array.Application2.main()].executor": "Run",
+    "Gradle.chap05-array-lecture-source [:com.ohgiraffers.section01.array.Application3.main()].executor": "Run",
+    "Gradle.chap05-array-lecture-source [:com.ohgiraffers.section03.copy.Application1.main()].executor": "Run",
+    "Gradle.chap05-array-lecture-source [:com.ohgiraffers.section03.copy.Application2.main()].executor": "Run",
+    "Gradle.chap05-array-lecture-source [:com.ohgiraffers.section2.dimensional.Application1.main()].executor": "Run",
+    "Gradle.chap05-array-lecture-source [:com.ohgiraffers.section2.dimensional.Application2.main()].executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "git-widget-placeholder": "main",
+    "ignore.virus.scanning.warn.message": "true",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/workspace/01_JAVA/chap05-array-lecture-source",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "configurable.group.appearance"
+  }
+}]]></component>
+  <component name="RunManager" selected="Application.com.ohgiraffers.practice.hard.Application1">
+    <configuration name="Application1" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.ohgiraffers.practice.normal.Application1" />
+      <module name="chap05-array-lecture-source.main" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.ohgiraffers.practice.normal.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="com.ohgiraffers.practice.hard.Application1" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.ohgiraffers.practice.hard.Application1" />
+      <module name="chap05-array-lecture-source.main" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.ohgiraffers.practice.hard.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="com.ohgiraffers.section02.dimensional.Application2" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.ohgiraffers.section02.dimensional.Application2" />
+      <module name="chap05-array-lecture-source.main" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.ohgiraffers.section02.dimensional.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="com.ohgiraffers.section03.copy.Application1" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.ohgiraffers.section03.copy.Application1" />
+      <module name="chap05-array-lecture-source.main" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.ohgiraffers.section03.copy.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="com.ohgiraffers.section03.copy.Application2" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.ohgiraffers.section03.copy.Application2" />
+      <module name="chap05-array-lecture-source.main" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.ohgiraffers.section03.copy.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.com.ohgiraffers.practice.hard.Application1" />
+        <item itemvalue="Application.Application1" />
+        <item itemvalue="Application.com.ohgiraffers.section03.copy.Application2" />
+        <item itemvalue="Application.com.ohgiraffers.section03.copy.Application1" />
+        <item itemvalue="Application.com.ohgiraffers.section02.dimensional.Application2" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-c43a25bc677f-intellij.indexing.shared.core-IU-263.9005.84" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="14a633c4-9ad4-4fc4-ac7c-6e175cf2a544" name="Changes" comment="" />
+      <created>1798094335117</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1798094335117</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>
