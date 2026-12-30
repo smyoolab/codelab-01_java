@@ -24,7 +24,6 @@ public class Application4 {
             case 2 : animal = new Tiger(); break;
             case 3 : animal = new Goat(); break;
             case 4 : animal = new Rabbit(); break;
-            default : return null;
         }
 
         return animal;
